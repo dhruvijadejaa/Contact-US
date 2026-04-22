@@ -1,0 +1,60 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    
+}
+
+.fieldset {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.fieldset input {
+  width: 100%;
+  border: none;        /* remove inner border */
+  outline: none;       /* remove focus outline */
+}
+
+.fieldset textarea {
+
+  width: 100%;
+
+  border: none;      /* remove inner border */
+
+  outline: none;     /* remove default focus outline */
+
+  resize: none;      /* optional */
+
+}
+
+.contact_form {
+  flex: 1;          /* takes available width */
+  display: flex;
+  flex-direction: column;
+}
+
+.top_btn{
+    display: flex;
+    gap: 30px;
+}
+
+.top_btn button {
+
+  flex: 1;   /* buttons take equal full width */
+
+}
+
+.form_control {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form_control input,textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box; /* important */
+}
